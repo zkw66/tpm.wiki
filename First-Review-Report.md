@@ -32,4 +32,11 @@
 
 ## 当前项目进度
 ![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima2.png)
+##web系统源代码百分比细化表
+![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima3.png)
+
+## 第一次迭代任务（9.23-10.13）
+### 项目当前迭代目标：
+1. 需求文档设计
+![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima4.png)
 
