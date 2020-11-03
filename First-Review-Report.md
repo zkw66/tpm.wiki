@@ -23,10 +23,20 @@
 完成需求分析文档，完成项目总结报告。
 
 ### 项目最终成果物预设
-1.需求分析文档
-2.web系统源代码
-3.单元测试源代码及测试用例
-4.性能测试源代码及测试用例
-5.功能测试源代码及测试用例
-6.项目总结报告
+1. 需求分析文档
+2. web系统源代码
+3. 单元测试源代码及测试用例
+4. 性能测试源代码及测试用例
+5. 功能测试源代码及测试用例
+6. 项目总结报告
+
+## 当前项目进度
+![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima2.png)
+## web系统源代码百分比细化表
+![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima3.png)
+
+## 第一次迭代任务（9.23-10.13）
+### 项目当前迭代目标：
+1. 需求文档设计
+![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima4.png)
 
