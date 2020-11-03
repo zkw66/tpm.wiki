@@ -23,4 +23,7 @@ jsp  -->   springboot + vue
 ### 当前项目进度
 ![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima5.png)
 
+### 任务分配
+![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima6.png)
+
 
