@@ -18,8 +18,8 @@
 5.  对登录以及管理员增删改查用户信息进行单元测试
 
 
-### 当前项目进度
-![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima5.png)
+### 当前迭代部分线框图
+![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima7.png)
 
 ### 任务分配
-![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima6.png)
+![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima8.png)
