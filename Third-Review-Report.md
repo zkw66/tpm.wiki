@@ -19,7 +19,7 @@
 
 
 ### 当前迭代部分线框图
-![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima7.png)
+![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima5.png)
 
 ### 任务分配
 ![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima8.png)
