@@ -24,3 +24,6 @@
 ![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima8.png)
 
 ### 任务分配
+![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima9.png)
+
+![](https://raw.githubusercontent.com/wiki/zkw66/tpm/images/ima10.png)
